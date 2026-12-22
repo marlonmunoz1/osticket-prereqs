@@ -39,7 +39,12 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 
 <h3>Step 2: Connect to Virtual Machine via Remote Desktop Connection using public IP Address.</h3><br>
 
-<p>A. Download <a href="https://drive.google.com/uc?export=download&id=1b3RBkXTLNGXbibeMuAynkfzdBC1NnqaD">osTicket-Installation-Files.zip</a> and Extract to Folder on your desktop named "osTicket-Installation-Files". </p>
+<p>A. Download <a href="https://drive.google.com/uc?export=download&id=1b3RBkXTLNGXbibeMuAynkfzdBC1NnqaD">osTicket-Installation-Files.zip</a> and extract to folder on your desktop named "osTicket-Installation-Files". </p><br><br>
+
+<h3>Step 3: Install and Enable IIS with CGI.</h3><br>
+
+<p>A. On Virtual Machine Navigate to Control Panel->Programs->Uninstall a program->"Turn Windows features on or off" and toggle Internet Information Services On.</p>
+<p>- Within World Wide Web Services->Application Development Features toggle CGI on.</p>
 
 <h3>Step 3</h3>
 
