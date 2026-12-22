@@ -32,9 +32,9 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 <p>A. Create Resource Group</p>
 <p>
 <img width="796" height="485" alt="Create Azure VM" src="https://github.com/user-attachments/assets/17e4f665-e472-49b9-8e69-73654774500f" />
-</p><br><br><br>
+</p><br><br>
 <p>B. Create username and password for Virtual Machine.</p><br>
-<img width="758" height="243" alt="user password" src="https://github.com/user-attachments/assets/48d7ede6-8100-4f9e-ae98-9e07df1b2af5" /><br><br><br>
+<img width="758" height="243" alt="user password" src="https://github.com/user-attachments/assets/48d7ede6-8100-4f9e-ae98-9e07df1b2af5" /><br><br>
 
 
 <h3>Step 2: </h3>
