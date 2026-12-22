@@ -37,7 +37,11 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 <img width="758" height="243" alt="user password" src="https://github.com/user-attachments/assets/48d7ede6-8100-4f9e-ae98-9e07df1b2af5" /><br><br>
 
 
-<h3>Step 2: </h3>
+<h3>Step 2: Connect to Virtual Machine via Remote Desktop Connection using public IP Address.</h3><br>
+
+<p>A. Download osTicket-Installation-Files.zip </p>
+
+<h3>Step 3</h3>
 
 <br />
 
