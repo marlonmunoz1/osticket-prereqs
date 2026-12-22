@@ -18,11 +18,13 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 
 <h2>List of Prerequisites</h2>
 
-- Item 1
-- Item 2
-- Item 3
-- Item 4
-- Item 5
+- Create Windows 11 Virtual Machine
+- Install and Enable IIS with CGI
+- Install PHP Manager and Rewrite Module for IIS.
+- Extract PHP into C:\PHP folder and Install "VC_redist.x86.exe"
+- Install and Configure MySQL
+- Install osTicket
+- Manage Permissions and Extensions
 
 <h2>Installation Steps</h2>
 
