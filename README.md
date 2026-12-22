@@ -43,8 +43,12 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 
 <h3>Step 3: Install and Enable IIS with CGI.</h3><br>
 
-<p>A. On Virtual Machine Navigate to Control Panel->Programs->Uninstall a program->"Turn Windows features on or off" and toggle Internet Information Services On.</p>
-<p>- Within World Wide Web Services->Application Development Features toggle CGI on.</p>
+<p>A. On Virtual Machine Navigate to Control Panel->Programs->Uninstall a program->"Turn Windows features on or off" and toggle Internet Information Services On.</p><br>
+<img width="413" height="366" alt="check iis on" src="https://github.com/user-attachments/assets/90cfc495-033f-4354-a1de-b25563b6034d" /><br><br>
+
+<p>- Within World Wide Web Services->Application Development Features toggle CGI on.</p><br>
+<img width="414" height="365" alt="check cgi on" src="https://github.com/user-attachments/assets/6957a428-2710-4081-b749-28bf445fd453" /><br><br>
+
 
 <h3>Step 3</h3>
 
