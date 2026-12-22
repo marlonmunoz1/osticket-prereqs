@@ -33,7 +33,7 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 <p>
 <img width="796" height="485" alt="Create Azure VM" src="https://github.com/user-attachments/assets/17e4f665-e472-49b9-8e69-73654774500f" />
 </p><br><br>
-<p>B. Create username and password for Virtual Machine.</p><br>
+<p>B. Create username and password for Virtual Machine.</p>
 <img width="758" height="243" alt="user password" src="https://github.com/user-attachments/assets/48d7ede6-8100-4f9e-ae98-9e07df1b2af5" /><br><br>
 
 
@@ -43,10 +43,10 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 
 <h3>Step 3: Install and Enable IIS with CGI.</h3><br>
 
-<p>A. On Virtual Machine Navigate to Control Panel->Programs->Uninstall a program->"Turn Windows features on or off" and toggle Internet Information Services On.</p><br>
+<p>A. On Virtual Machine Navigate to Control Panel->Programs->Uninstall a program->"Turn Windows features on or off" and toggle Internet Information Services On.</p>
 <img width="413" height="366" alt="check iis on" src="https://github.com/user-attachments/assets/90cfc495-033f-4354-a1de-b25563b6034d" /><br><br>
 
-<p>- Within World Wide Web Services->Application Development Features toggle CGI on.</p><br>
+<p>- Within World Wide Web Services->Application Development Features toggle CGI on.</p>
 <img width="414" height="365" alt="check cgi on" src="https://github.com/user-attachments/assets/6957a428-2710-4081-b749-28bf445fd453" /><br><br>
 
 
