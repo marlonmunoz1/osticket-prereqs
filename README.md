@@ -49,6 +49,10 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 <p>- Within World Wide Web Services->Application Development Features toggle CGI on.</p>
 <img width="414" height="365" alt="check cgi on" src="https://github.com/user-attachments/assets/6957a428-2710-4081-b749-28bf445fd453" /><br><br>
 
+<h3>Step 4: Install PHP Manager and Rewrite Moddule</h3><br>
+
+<p></p>
+
 
 <h3>Step 3</h3>
 
