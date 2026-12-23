@@ -49,12 +49,18 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 <p>- Within World Wide Web Services->Application Development Features toggle CGI on.</p>
 <img width="414" height="365" alt="check cgi on" src="https://github.com/user-attachments/assets/6957a428-2710-4081-b749-28bf445fd453" /><br><br>
 
-<h3>Step 4: Install PHP Manager and Rewrite Moddule</h3><br>
+<h3>Step 4: Install PHP Manager and Rewrite Moddule in "osTicket-Installation-Files" folder.</h3><br>
 
-<p></p>
+<p>A. Install PHP Manager (PHPManagerForIIS_V1.5.0.msi).</p>
+<img width="740" height="629" alt="install php" src="https://github.com/user-attachments/assets/07047161-ff3b-467f-b673-2963810adeb1" /><br><br>
+
+<p>B. Install the Rewrite Module (rewrite_amd64_en-US.msi).</p>
+<img width="739" height="619" alt="install rewrite" src="https://github.com/user-attachments/assets/dda5a25f-216c-4a7b-837c-056a6cccf670" /><br><br>
 
 
-<h3>Step 3</h3>
+
+
+<h3>Step 5</h3>
 
 <br />
 
