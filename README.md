@@ -92,6 +92,26 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 <p>A. In “osTicket-Installation-Files” folder, unzip “osTicket-v1.15.8.zip” and copy "upload" to into “C:\inetpub\wwwroot” and rename "upload" to "osTicket".</p>
 <img width="305" height="122" alt="Screenshot from 2026-12-22 18-45-15" src="https://github.com/user-attachments/assets/25f66af2-f762-45ba-a290-72a62a50f01b" /><br><br>
 
+<p>B. Reload IIS server (click Stop then Start).</p>
+
+<p>C. Within IIS, Navigate to sites-> Default-> osTicket and on far right click “Browse *:80”.</p>
+<img width="912" height="344" alt="clock browse 80" src="https://github.com/user-attachments/assets/cb50bcac-cd96-4404-875e-7159b94d5154" /><br><br>
+
+<p>- You will reach osTicket Installer and see some extensions are not enabled.</p>
+<img width="820" height="739" alt="some extensions not enabled" src="https://github.com/user-attachments/assets/ca8ec902-95d5-4d16-b493-f8442572b59c" /><br><br>
+
+<p>D. To enable extensions, go to IIS, sites -> Default -> osTicket -> PHP Manager -> Enable or disable an extension and enable php_imap.dll, php_intl.dll, and php_opcache.dll.</p>
+<img width="908" height="694" alt="php extensions iis" src="https://github.com/user-attachments/assets/1b569cf0-9ef0-4e42-92e2-1058e4906e57" /><br><br>
+
+<p>- Refresh osTicket in browser and you will see the extensions are now added.</p>
+<img width="746" height="728" alt="extensions enabled" src="https://github.com/user-attachments/assets/26510293-02d3-4ad9-bf57-dbdacd8ff147" /><br><br>
+
+
+
+
+
+
+
 <h3>Step 8: </h3>
 
 
