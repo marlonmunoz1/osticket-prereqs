@@ -65,7 +65,24 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 <img width="564" height="310" alt="extract php to c drive folder" src="https://github.com/user-attachments/assets/7a8f8d58-2d47-478f-996d-d13456ceb76e" /><img width="610" height="444" alt="extract to c folder 2" src="https://github.com/user-attachments/assets/a7f68764-be1e-4759-91a6-abfcf2b10da0" /><br><br>
 
 
-<h3>Step 5</h3>
+<h3>Step 5: Install "VC_redist.x86.exe" and MySQL.</h3><br>
+
+<p>A. Install "VC_redist.x86.exe" in "osTicket-Installation-Files" folder.</p>
+<img width="704" height="414" alt="install redist" src="https://github.com/user-attachments/assets/609eff8b-99f7-4ba3-91a1-af61d6dac23d" /><br><br>
+<p>B. Install "MySQL 5.5.62" in "osTicket-Installation-Files" folder.</p><img width="698" height="359" alt="install mysql" src="https://github.com/user-attachments/assets/af26225c-ec46-42c8-be90-4e8f13935c35" /><br><br>
+
+<p>C. Launch MySQL Configuration Wizard and choose Standard Configuration.</p>
+<img width="489" height="369" alt="standard config" src="https://github.com/user-attachments/assets/f0a87051-51df-40e1-bf5c-ed52f8dbb18b" /><br><br>
+
+<p>D. Create username and password in Security settings. </p>
+<img width="493" height="375" alt="create root password" src="https://github.com/user-attachments/assets/a9467ed2-cfc7-4ff5-afbd-9379cc298746" /><br><br>
+
+<h3>Step 6:</h3>
+
+
+
+
+
 
 <br />
 
