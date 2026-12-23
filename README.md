@@ -34,7 +34,7 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 <img width="796" height="485" alt="Create Azure VM" src="https://github.com/user-attachments/assets/17e4f665-e472-49b9-8e69-73654774500f" />
 </p><br><br>
 <p>B. Create username and password for Virtual Machine.</p>
-<img width="758" height="243" alt="user password" src="https://github.com/user-attachments/assets/48d7ede6-8100-4f9e-ae98-9e07df1b2af5" /><br><br>
+<br>
 
 
 <h3>Step 2: Connect to Virtual Machine via Remote Desktop Connection using public IP Address.</h3><br>
@@ -74,8 +74,7 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 <p>C. Launch MySQL Configuration Wizard and choose Standard Configuration.</p>
 <img width="489" height="369" alt="standard config" src="https://github.com/user-attachments/assets/f0a87051-51df-40e1-bf5c-ed52f8dbb18b" /><br><br>
 
-<p>D. Create username and password in Security settings. </p>
-<img width="493" height="375" alt="create root password" src="https://github.com/user-attachments/assets/a9467ed2-cfc7-4ff5-afbd-9379cc298746" /><br><br>
+<p>D. Create username and password in Security settings. </p><br>
 
 <h3>Step 6: Register PHP in IIS.</h3><br>
 
