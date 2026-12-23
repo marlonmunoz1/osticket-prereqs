@@ -112,7 +112,8 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 
 <p>F. Assign Permissions, right click ost-config.php-> Properties-> Security -> Advanced -> Disable Inheritance -> "Remove all inherited permissions from this object".</p><br>
 
-<p>G. Click Add (Add permissions) then click select a principal and</p>
+<p>G. Click Add (Add permissions) then click select a principal and type Everyone in bottom box (FOR LAB PURPOSES ONLY).</p>
+<img width="489" height="287" alt="permission to all " src="https://github.com/user-attachments/assets/8055215b-bbfd-4e87-8bb4-fe86e15591e8" /><br><br>
 
 
 
