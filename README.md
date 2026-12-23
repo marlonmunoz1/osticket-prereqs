@@ -123,19 +123,14 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 <p>B. Install "HeidiSQL" in “osTicket-Installation-Files” folder.</p>
 <img width="706" height="507" alt="install heidi " src="https://github.com/user-attachments/assets/63427c95-7817-40b0-8a42-e3e40a60a18c" /><br><br>
 
-<p> </p>
+<p>C. Launch HeidiSQL and create new database with same user and password credentials as when we created MySQL server in beginning. Click open.</p>
 
+<p>D. Click Unnamed top right -> Create new -> Database and name it "osTicket".</p>
+<img width="885" height="266" alt="create database heidi" src="https://github.com/user-attachments/assets/5e23d5b4-2023-4dff-9a16-8e12254eb10b" /><br><br>
 
+<p>E. Go back to osTicket in browser and put "osTicket" into MySQL Databse field and the username and password you just created when creating database.</p>
 
-
-<h3>Step 8: </h3>
-
-
-
-
-
-
-
+<p>F. CLick Install Now. Now we have finished Installing and Configuring for osTicket and this concludes the lab.</p>
 
 <br />
 
