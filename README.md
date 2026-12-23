@@ -106,7 +106,13 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 <p>- Refresh osTicket in browser and you will see the extensions are now added.</p>
 <img width="746" height="728" alt="extensions enabled" src="https://github.com/user-attachments/assets/26510293-02d3-4ad9-bf57-dbdacd8ff147" /><br><br>
 
+<p>E. Rename: ost-sampleconfig.php to ost-config.php from C:\inetpub\wwwroot\osTicket\include\ost-sampleconfig.php
+</p>
+<img width="207" height="58" alt="ost config" src="https://github.com/user-attachments/assets/52f3d4de-abd1-4b5c-b1e1-3125ee391099" /><br><br>
 
+<p>F. Assign Permissions, right click ost-config.php-> Properties-> Security -> Advanced -> Disable Inheritance -> "Remove all inherited permissions from this object".</p><br>
+
+<p>G. Click Add (Add permissions) then click select a principal and</p>
 
 
 
