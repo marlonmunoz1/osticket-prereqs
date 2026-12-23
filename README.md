@@ -115,7 +115,16 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 <p>G. Click Add (Add permissions) then click select a principal and type Everyone in bottom box (FOR LAB PURPOSES ONLY). Toggle full permissions and apply settings.</p>
 <img width="489" height="287" alt="permission to all " src="https://github.com/user-attachments/assets/8055215b-bbfd-4e87-8bb4-fe86e15591e8" /><br><br>
 
-<h3>Step 8: Continue setting osTicket in Browser.</h3>
+<h3>Step 8: Continue setting up osTicket in Browser.</h3>
+
+<p>A. Create Credentials for osTicket(I used fake email for lab purposes) for System Settings and Admin User.</p>
+<img width="828" height="630" alt="setup OSTicket creds" src="https://github.com/user-attachments/assets/44fce6f9-0f03-4474-a733-bb38980adb36" /><br><br>
+
+<p>B. Install "HeidiSQL" in “osTicket-Installation-Files” folder.</p>
+<img width="706" height="507" alt="install heidi " src="https://github.com/user-attachments/assets/63427c95-7817-40b0-8a42-e3e40a60a18c" /><br><br>
+
+<p> </p>
+
 
 
 
