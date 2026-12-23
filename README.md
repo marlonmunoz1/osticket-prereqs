@@ -61,7 +61,7 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 <p>C. Create PHP Folder in C: Drive.</p>
 <img width="681" height="618" alt="php folder c drive" src="https://github.com/user-attachments/assets/201249a0-6b0c-4559-baa8-a91178089dca" /><br><br>
 
-<p>D.In "osTicket-Installation-Files" folder, Extract "php-7.3.8-nts-Win32-VC15-x86.zip" into "C:\PHP" folder.</p>
+<p>D. In "osTicket-Installation-Files" folder, Extract "php-7.3.8-nts-Win32-VC15-x86.zip" into "C:\PHP" folder.</p>
 <img width="564" height="310" alt="extract php to c drive folder" src="https://github.com/user-attachments/assets/7a8f8d58-2d47-478f-996d-d13456ceb76e" /><img width="610" height="444" alt="extract to c folder 2" src="https://github.com/user-attachments/assets/a7f68764-be1e-4759-91a6-abfcf2b10da0" /><br><br>
 
 
@@ -124,7 +124,7 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 
 <p>C. Launch HeidiSQL and create new database with same user and password credentials as when we created MySQL server in beginning. Click open.</p>
 
-<p>D. Click Unnamed top right -> Create new -> Database and name it "osTicket".</p>
+<p>D. Click Unnamed -> Create new -> Database and name it "osTicket".</p>
 <img width="885" height="266" alt="create database heidi" src="https://github.com/user-attachments/assets/5e23d5b4-2023-4dff-9a16-8e12254eb10b" /><br><br>
 
 <p>E. Go back to osTicket in browser and put "osTicket" into MySQL Databse field and the username and password you just created when creating database.</p>
