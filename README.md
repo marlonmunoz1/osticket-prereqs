@@ -84,7 +84,10 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 <p>B. Register PHP from within IIS, click PHP Manager-> Register new PHP Version. Then click -> C:\PHP\php-cgi.exe.</p>
 <img width="502" height="213" alt="register php app" src="https://github.com/user-attachments/assets/ca26b166-bc81-4938-a750-bd17b818c544" /><br><br>
 
-<p>C.</p>
+<p>C.Reload IIS (Stop and Start).</p>
+<img width="196" height="240" alt="stop and start iis server after php" src="https://github.com/user-attachments/assets/bb766b93-d468-4a22-be70-ef7b854b9750" /><br><br>
+
+
 
 
 
