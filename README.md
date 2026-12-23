@@ -77,7 +77,14 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 <p>D. Create username and password in Security settings. </p>
 <img width="493" height="375" alt="create root password" src="https://github.com/user-attachments/assets/a9467ed2-cfc7-4ff5-afbd-9379cc298746" /><br><br>
 
-<h3>Step 6:</h3>
+<h3>Step 6: Register PHP in IIS.</h3><br>
+
+<p>A. Open IIS as Administrator.</p>
+
+<p>B. Register PHP from within IIS, click PHP Manager-> Register new PHP Version. Then click -> C:\PHP\php-cgi.exe.</p>
+<img width="502" height="213" alt="register php app" src="https://github.com/user-attachments/assets/ca26b166-bc81-4938-a750-bd17b818c544" /><br><br>
+
+<p>C.</p>
 
 
 
