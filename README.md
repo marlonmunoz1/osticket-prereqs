@@ -84,8 +84,15 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 <p>B. Register PHP from within IIS, click PHP Manager-> Register new PHP Version. Then click -> C:\PHP\php-cgi.exe.</p>
 <img width="502" height="213" alt="register php app" src="https://github.com/user-attachments/assets/ca26b166-bc81-4938-a750-bd17b818c544" /><br><br>
 
-<p>C.Reload IIS (Stop and Start).</p>
+<p>C.Reload IIS (click Stop and then Start).</p>
 <img width="196" height="240" alt="stop and start iis server after php" src="https://github.com/user-attachments/assets/bb766b93-d468-4a22-be70-ef7b854b9750" /><br><br>
+
+<h3>Step 7: Install and Configure osTicket.</h3><br>
+
+<p>A. In “osTicket-Installation-Files” folder, unzip “osTicket-v1.15.8.zip” and copy "upload" to into “C:\inetpub\wwwroot” and rename "upload" to "osTicket".</p>
+<img width="305" height="122" alt="Screenshot from 2026-12-22 18-45-15" src="https://github.com/user-attachments/assets/25f66af2-f762-45ba-a290-72a62a50f01b" /><br><br>
+
+<h3>Step 8: </h3>
 
 
 
