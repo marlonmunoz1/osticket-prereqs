@@ -49,15 +49,20 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 <p>- Within World Wide Web Services->Application Development Features toggle CGI on.</p>
 <img width="414" height="365" alt="check cgi on" src="https://github.com/user-attachments/assets/6957a428-2710-4081-b749-28bf445fd453" /><br><br>
 
-<h3>Step 4: Install PHP Manager and Rewrite Moddule in "osTicket-Installation-Files" folder.</h3><br>
+<h3>Step 4: Install PHP Manager and Rewrite Moddule.</h3><br>
 
-<p>A. Install PHP Manager (PHPManagerForIIS_V1.5.0.msi).</p>
+<p>A. Install PHP Manager (PHPManagerForIIS_V1.5.0.msi) in "osTicket-Installation-Files" folder.</p>
 <img width="740" height="629" alt="install php" src="https://github.com/user-attachments/assets/07047161-ff3b-467f-b673-2963810adeb1" /><br><br>
 
-<p>B. Install the Rewrite Module (rewrite_amd64_en-US.msi).</p>
+<p>B. Install the Rewrite Module (rewrite_amd64_en-US.msi) in "osTicket-Installation-Files" folder.</p>
 <img width="739" height="619" alt="install rewrite" src="https://github.com/user-attachments/assets/dda5a25f-216c-4a7b-837c-056a6cccf670" /><br><br>
 
 
+<p>C. Create PHP Folder in C: Drive.</p>
+<img width="681" height="618" alt="php folder c drive" src="https://github.com/user-attachments/assets/201249a0-6b0c-4559-baa8-a91178089dca" /><br><br>
+
+<p>D.In "osTicket-Installation-Files" folder, Extract "php-7.3.8-nts-Win32-VC15-x86.zip" into "C:\PHP" folder.</p>
+<img width="564" height="310" alt="extract php to c drive folder" src="https://github.com/user-attachments/assets/7a8f8d58-2d47-478f-996d-d13456ceb76e" /><img width="610" height="444" alt="extract to c folder 2" src="https://github.com/user-attachments/assets/a7f68764-be1e-4759-91a6-abfcf2b10da0" /><br><br>
 
 
 <h3>Step 5</h3>
